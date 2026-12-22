@@ -1,0 +1,861 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:js='true' b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta content='58d1bde2d9731c6f9a9d1c6767d3a853' name='p:domain_verify'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+  <b:if cond='data:blog.pageType == &quot;item&quot; or data:blog.pageType == &quot;static_page&quot;'>
+    <title><data:blog.pageName/></title>
+  <b:elseif cond='data:blog.searchLabel'/>
+    <title><data:blog.pageName/> Recipes — Golden Bites</title>
+  <b:else/>
+    <title><data:blog.pageTitle/></title>
+  </b:if>
+  <b:if cond='data:blog.searchLabel'>
+    <meta expr:content='&quot;Explore easy &quot; + data:blog.searchLabel + &quot; recipes from Golden Bites — step-by-step recipes with honest timings, tips and substitutions.&quot;' name='description'/>
+  </b:if>
+  <b:include data='blog' name='all-head-content'/>
+  <link href='https://fonts.googleapis.com' rel='preconnect'/>
+  <link crossorigin='' href='https://fonts.gstatic.com' rel='preconnect'/>
+  <link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap' rel='stylesheet'/>
+  <script type='application/ld+json'>
+  {"@context":"https://schema.org","@type":"WebSite","name":"Golden Bites","url":"<data:blog.homepageUrl/>","potentialAction":{"@type":"SearchAction","target":"<data:blog.homepageUrl/>search?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+  <b:skin><![CDATA[
+    :root{--navy:#FFFDF8;--panel:#FFFFFF;--gold:#E7B34C;--white:#292D2A;--muted:#6B716C;--border:#E2E7DF;--green:#244B3C;--sage:#A8B89A;--cream:#F5F1E8;--ink:#292D2A;--radius:18px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    html{background:#FFFDF8}body{margin:0;background:var(--navy);color:var(--white);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    a:hover{color:var(--gold)}
+    img{max-width:100%;height:auto}
+    .wrap{width:min(1160px,calc(100% - 36px));margin:0 auto}
+    .topline{height:4px;background:var(--gold)}
+    .site-header{background:#244B3C;border-bottom:1px solid var(--border);position:relative;z-index:5}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0}
+    .brand{font-size:clamp(20px,3vw,28px);font-weight:800;letter-spacing:-.5px}
+    .brand span{color:var(--gold)}
+    .brand-mark{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);border-radius:10px;width:36px;height:36px;margin-right:9px;color:var(--gold);font-size:20px}
+    .nav{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:700}
+    .search-form{display:flex;gap:6px;align-items:center}
+    .search-form input{width:150px;min-width:0;background:#FFFFFF;border:1px solid var(--border);border-radius:999px;color:var(--white);padding:10px 13px}
+    .search-form button,.gold-btn{border:0;background:var(--gold);color:#292D2A;font-weight:800;border-radius:999px;padding:11px 17px;cursor:pointer}
+    .gold-btn:hover,.gold-btn:focus-visible{color:#292D2A;background:#f0c35c;text-decoration:none}
+    .menu-toggle{display:none;background:transparent;border:1px solid var(--border);color:var(--white);border-radius:10px;padding:8px 11px;font-size:20px}
+    .hero{padding:46px 0 28px}
+    .hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}
+    .hero-main,.hero-small,.post-card,.sidebar-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+    .hero-main{min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;background:linear-gradient(0deg,rgba(20,38,29,.96),rgba(20,38,29,.25)),url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC-izdumdRIesXo6L5JZ47eyMSZcLAFYfAE1iWIluxReQcPNCeFhQFUuhhf3l0xF7lOAxuyHALnor0KSwdE0QRb8NpfvFJTuFwYbJAhiPvEqbufAosEALs5axQLIgArUTK3-9uIBHrpFxA5_DscF63TroC7OsCxMuoOUam-XEi4BCRKwSgnqjai0gqtrcI/s1600/media-generation-food-hero-0-e9c5719d-483f-4b85-acc0-a660a7062f5a.webp') center/cover no-repeat}
+    .eyebrow{color:var(--gold);text-transform:uppercase;font-size:12px;letter-spacing:1.6px;font-weight:800}
+    h1,h2,h3{line-height:1.2;margin-top:0}
+    .hero-main h1{font-size:clamp(30px,4vw,48px);max-width:700px;margin:12px 0}
+    .hero-main p{color:var(--muted);max-width:620px;margin:0 0 20px}
+    .hero-side{display:grid;gap:22px}
+    .hero-small{padding:22px;display:flex;flex-direction:column;justify-content:flex-end;min-height:154px;background:linear-gradient(135deg,#DCE5D5,#F5F1E8)}
+    .hero-small h3{margin:8px 0 0;font-size:21px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:26px 0 18px}
+    .section-head h2{margin:0;font-size:clamp(23px,3vw,30px)}
+    .section-head p{margin:4px 0 0;color:var(--muted)}
+    .posts-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:26px;padding-bottom:24px}
+    .post-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .post-card{display:flex;flex-direction:column;min-width:0}
+    .post-thumb{height:170px;background:linear-gradient(135deg,#A8B89A,#244B3C);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:34px;overflow:hidden}
+    .post-thumb img{width:100%;height:100%;object-fit:cover}
+    .post-content{padding:17px;display:flex;flex-direction:column;flex:1}
+    .post-label{color:var(--gold);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px}
+    .post-title{font-size:18px;margin:8px 0}
+    .post-excerpt{color:var(--muted);font-size:14px;margin:0 0 14px}
+    .post-meta{color:var(--muted);font-size:12px;margin-top:auto}
+    .read-more{color:#9A6B0F;font-weight:800;font-size:13px;display:inline-block;margin-top:12px}
+    .sidebar{display:flex;flex-direction:column;gap:18px}
+    .sidebar-card{padding:20px}
+    .sidebar-card h3{margin:0 0 14px;font-size:18px}
+    .sidebar-card ul{list-style:none;margin:0;padding:0}
+    .sidebar-card li{padding:8px 0;border-bottom:1px solid var(--border);color:var(--muted)}
+    .sidebar-card li:last-child{border-bottom:0}
+    .category-chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{border:1px solid var(--border);border-radius:999px;padding:7px 11px;color:var(--muted);font-size:13px}
+    .blog-post{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(20px,4vw,42px);margin:30px 0}
+    .blog-post h1{font-size:clamp(30px,4vw,44px)}
+    .post-body{font-size:17px;line-height:1.85;color:#292D2A;overflow-wrap:anywhere}
+    .post-body img{border-radius:12px}
+    .archive-head{margin:4px 0 16px}.archive-head h2{margin:0;font-size:clamp(22px,3vw,30px);border-left:4px solid var(--gold);padding-left:12px}.blog-pager{display:flex;justify-content:space-between;gap:12px;margin:26px 0}
+    .blog-pager a{background:var(--panel);border:1px solid var(--border);padding:10px 16px;border-radius:999px}
+    .site-footer{border-top:4px solid var(--gold);background:#244B3C;padding:44px 0 24px;margin-top:20px}
+    .footer-links{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:34px}
+    .footer-col h3{font-size:21px;letter-spacing:1px;margin:0 0 18px}
+    .footer-col ul{list-style:none;padding:0;margin:0}
+    .footer-col li{margin:12px 0;color:#E9EFE6;font-size:16px}
+    .footer-brand-row{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:24px 0 14px}
+    .footer-logo{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:13px;padding:8px 12px;font-weight:800;font-size:18px}
+    .footer-logo .shield{color:var(--gold);font-size:28px}
+    .footer-logo .money{color:var(--gold)}
+    .socials{display:flex;gap:10px;flex-wrap:wrap}
+    .socials a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--border);border-radius:50%;background:#1B3A2E;color:#E9EFE6;font-weight:800}
+    .footer-tagline{text-align:center;color:var(--gold);font-weight:800;font-size:21px;margin:12px 0}
+    .footer-description{text-align:center;max-width:680px;margin:18px auto 48px;color:var(--muted);font-size:17px}
+    .contact-title{text-align:center;font-size:20px;letter-spacing:1px;margin-bottom:20px}
+    .contact-row{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-bottom:40px}
+    .contact-link{display:flex;align-items:center;gap:12px;color:#E9EFE6}
+    .contact-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--border);background:#1B3A2E;color:var(--gold);font-weight:800}
+    .newsletter{background:#F5F1E8;border:1px solid var(--border);border-radius:24px;padding:26px 28px;margin:0 0 34px}
+    .newsletter h3{font-size:22px;letter-spacing:1px;margin:0 0 10px}
+    .newsletter p{color:var(--muted);margin:0 0 20px}
+    .newsletter-form{display:flex;gap:12px}
+    .newsletter-form input{flex:1;min-width:0;background:#FFFFFF;border:1px solid var(--border);border-radius:999px;padding:15px 20px;color:var(--white);font-size:16px}
+    .newsletter-form button{background:var(--gold);color:#292D2A;border:0;border-radius:999px;padding:14px 24px;font-weight:800;cursor:pointer}
+    .footer-bottom{border-top:1px solid rgba(255,253,248,.25);padding-top:22px;text-align:center;color:var(--muted)}
+    .footer-bottom p{margin:4px 0}
+    .footer-slogan{color:var(--gold);font-style:italic;font-size:17px}
+    .back-top{position:fixed;right:22px;bottom:20px;width:54px;height:54px;border:0;border-radius:50%;background:var(--gold);color:#292D2A;font-size:28px;box-shadow:0 8px 28px #0006;cursor:pointer;z-index:9}
+    .empty-note{color:var(--muted);padding:20px;background:var(--panel);border:1px solid var(--border);border-radius:12px}
+    .contact-block{margin:0 0 10px}
+    .contact-block h2{font-size:24px}
+    .contact-form-widget{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:30px}
+    .contact-form .form-group{margin-bottom:16px}
+    .contact-form label{display:block;margin-bottom:6px;color:var(--muted);font-size:14px}
+    .contact-form-name,.contact-form-email,.contact-form-email-message{width:100%;background:#FFFFFF;border:1px solid var(--border);border-radius:10px;color:var(--white);padding:12px 14px;font-size:15px;font-family:inherit}
+    .contact-form-button{background:var(--gold);color:#292D2A;border:0;font-weight:800;border-radius:999px;padding:12px 22px;cursor:pointer}
+    .contact-form-error-message{color:#B3261E;font-size:13px;margin-top:8px}
+    .contact-form-success-message{color:#1E7B34;font-size:13px;margin-top:8px}
+    .brand{border:1px solid var(--border);border-radius:14px;padding:7px 12px;background:#1B3A2E}
+    .brand-lockup{height:46px;width:auto;display:block}
+    .footer-lockup{height:34px;width:auto;display:block}
+    .hero-btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .ghost-btn{border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:12px 20px;font-weight:700;background:rgba(20,38,29,.45)}
+    .hs-dessert{background:linear-gradient(0deg,rgba(20,38,29,.92),rgba(20,38,29,.30)),url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibdraUQoupFQeDw7W5xjWVbW8-T6crpeh2HeI0n9mo0CYb0a12wUzsZEwDD1PlMfv5LA_Y68QVLcJ-5mdHILSgG6QaAnvyzPPcZ2eoFXS1A7xdvYaIJdJCO30vsKy0J8GO__ctlZsi2rG_bs9nFm0uVjKxDPZtf70Y4Nyv5c82Gj9_UYrgVpNAQG8AP35l/s800/media-generation-hero-dessert-0-95c6c1bc-5a97-4532-935a-3aca87dd1134.webp') center/cover no-repeat}
+    .hs-quick{background:linear-gradient(0deg,rgba(20,38,29,.92),rgba(20,38,29,.30)),url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy-PT2ZY-H0v1VN-pgzWIRaoDi5UaWHOvJAkWvgHGLR1mASukW5It5R36gwAEjECsnlXs_w3JBnulXWMToQ786K3YLkuUSQXWjdLIc6ISQnMwQD0KC2voG9EO3cqPSJXycFmIuL6Yt3hnxn8T8wSqiTjD7grDC4cNtf9DU8SUkGuMSUmvih3WLsp94oZFf/s800/media-generation-hero-quickbites-0-23bd785c-e7ef-4ddc-8648-25508ae4ea84.webp') center/cover no-repeat}
+    .socials a svg{display:block}
+    .header-socials a{width:38px;height:38px}
+    @media(max-width:980px){.header-socials a{width:34px;height:34px}}
+    @media(max-width:980px){.nav{gap:12px}.search-form input{width:120px}.posts-layout{grid-template-columns:1fr}.sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:720px){.wrap{width:min(100% - 28px,600px)}.header-inner{flex-wrap:wrap;padding:12px 0;gap:10px;align-items:center}.brand{order:1}.brand-lockup{height:32px}.header-socials{order:2;display:flex;margin-left:auto;gap:6px}.header-socials a{width:31px;height:31px}.header-socials svg{width:15px;height:15px}.menu-toggle{order:3;display:flex;align-items:center;justify-content:center;width:45px;height:45px;border:1px solid var(--gold);border-radius:12px;color:var(--gold);background:rgba(231,179,76,.08);font-size:21px;padding:0}.nav{order:4;display:none;flex-direction:column;align-items:stretch;width:100%;padding:10px 0 4px}.nav.open{display:flex}.nav a{padding:8px 0;border-bottom:1px solid var(--border)}.search-form{display:none}.hero{padding-top:24px}.hero-grid{grid-template-columns:1fr}.hero-main{min-height:300px;padding:22px}.hero-side{grid-template-columns:1fr 1fr;gap:12px}.hero-small{min-height:150px;padding:16px}.hero-small h3{font-size:17px}.post-grid{grid-template-columns:1fr}.post-thumb{height:210px}.sidebar{grid-template-columns:1fr}.footer-links{grid-template-columns:1fr 1fr;gap:20px}.footer-col h3{font-size:16px}.footer-col li{font-size:15px;margin:10px 0}.footer-brand-row{flex-direction:row;align-items:center}.socials{gap:8px}.footer-tagline{font-size:19px}.footer-description{font-size:16px;margin-bottom:36px}.newsletter{padding:22px 18px}.newsletter-form{flex-direction:column}.newsletter-form button{width:100%}.back-top{right:14px;bottom:14px;width:48px;height:48px}}
+    @media(max-width:380px){.footer-links{gap:12px}.footer-col li{font-size:14px}.hero-side{grid-template-columns:1fr}.contact-row{align-items:flex-start;flex-direction:column;margin-left:10px}.footer-logo{font-size:16px}}
+    .post-label{color:#9A6B0F}
+
+    /* v3 footer grid — desktop 4 columns like the reference; mobile stacks like the reference */
+    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:34px;margin-bottom:34px;text-align:left}
+    .f-brand{display:flex;flex-direction:column;align-items:flex-start}
+    .f-brand .footer-logo{order:1}
+    .f-brand .footer-tagline{order:2;text-align:left;margin:14px 0 10px}
+    .f-brand .footer-description{order:3;text-align:left;margin:0 0 16px;max-width:340px}
+    .f-brand .socials{order:4}
+    .f-contact .contact-row{flex-direction:column;align-items:flex-start;gap:12px;margin:0}
+    .f-contact .contact-title{text-align:left;margin:0 0 18px}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;text-align:left}.f-brand{margin-left:28px}.footer-bottom{padding-left:28px;padding-right:64px}
+    @media(max-width:720px){
+      .footer-grid{grid-template-columns:1fr 1fr;gap:20px}
+      .f-quick{order:1}.f-cat{order:2}
+      .f-brand{order:3;grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center}
+      .f-brand .socials{order:2;margin-left:auto}
+      .f-brand .footer-tagline{order:3;width:100%;text-align:center}
+      .f-brand .footer-description{order:4;width:100%;text-align:center;max-width:100%}
+      .f-contact{order:4;grid-column:1/-1}
+      .f-contact .contact-title{text-align:center}
+      .f-contact .contact-row{flex-direction:row;justify-content:center;flex-wrap:wrap}
+      .footer-bottom{flex-direction:column;align-items:center;text-align:center}
+    }
+
+    /* v3.1 header fit: stop nav labels wrapping mid-word on desktop */
+    .nav a{white-space:nowrap}
+    .header-inner{flex-wrap:wrap;row-gap:10px}
+    .brand-lockup{height:42px}
+    .search-form input{width:150px}
+
+    /* v3.2 mobile header: everything in ONE row like the reference screenshot */
+    @media(max-width:720px){
+      .header-inner{flex-wrap:nowrap;gap:6px}
+      .brand{padding:5px 8px;min-width:0}
+      .brand-lockup{height:26px}
+      .header-socials{gap:5px}
+      .header-socials a{width:28px;height:28px}
+      .header-socials svg{width:14px;height:14px}
+      .menu-toggle{width:40px;height:40px;font-size:19px;flex:0 0 auto}
+    }
+
+    /* v3.3 mobile footer: social icons stay on the SAME row as the logo, at the right end */
+    @media(max-width:720px){
+      .f-brand{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:10px}
+      .f-brand .footer-logo{grid-column:1;grid-row:1;padding:6px 9px}
+      .footer-lockup{height:28px}
+      .f-brand .socials{grid-column:2;grid-row:1;justify-self:end;margin-left:0;gap:6px;flex-wrap:nowrap}
+      .f-brand .socials a{width:32px;height:32px}
+      .f-brand .socials svg{width:16px;height:16px}
+      .f-brand .footer-tagline{grid-column:1/-1;grid-row:2}
+      .f-brand .footer-description{grid-column:1/-1;grid-row:3}
+    }
+
+    /* v3.5: one Popular Posts only, tidy popular list, footer Categories shifted right */
+    #PopularPosts2{display:none!important}
+    .sidebar-card .widget.PopularPosts > h2{display:none}
+    .popular-posts ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+    .popular-posts li{display:flex;gap:10px;align-items:center;margin:0;padding:0}
+    .popular-posts .item-thumbnail img{width:56px;height:56px;object-fit:cover;border-radius:10px;display:block}
+    .popular-posts .item-title{font-size:14px;line-height:1.35}
+    .popular-posts .item-snippet{display:none}
+    @media(max-width:720px){
+      .footer-grid{grid-template-columns:auto 1fr}
+      .f-cat{justify-self:end;text-align:left;min-width:130px}
+      .f-cat h4,.f-cat li,.f-cat a{text-align:left}
+    }
+
+    /* v3.6 mobile menu: dropdown panel below the header (header row stays one line) */
+    @media(max-width:720px){
+      .header-inner{flex-wrap:nowrap!important;gap:6px}
+      .brand-lockup{height:24px}
+      .header-socials a{width:26px;height:26px}
+      .header-socials svg{width:13px;height:13px}
+      .menu-toggle{width:38px;height:38px;flex:0 0 auto}
+      .nav{position:absolute;top:100%;left:0;right:0;width:auto;background:#244B3C;border-bottom:1px solid var(--border);box-shadow:0 18px 30px rgba(0,0,0,.45);padding:8px 16px 14px;z-index:60}
+      .nav a{padding:11px 2px}
+    }
+
+    /* v3.10 sticky footer: no empty space below the footer on tall screens */
+    body{display:flex;flex-direction:column}
+    main.wrap{flex:1 0 auto}
+    .site-footer{flex-shrink:0}
+
+    /* v3.13 professional homepage: features strip, category tiles, about teaser */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 6px}
+    .feature{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:flex-start}
+    .feature svg{flex:0 0 auto;width:26px;height:26px;color:var(--gold)}
+    .feature h3{margin:0 0 4px;font-size:16px}
+    .feature p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.5}
+    .cat-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 8px}
+    .cat-tile{position:relative;border-radius:16px;overflow:hidden;min-height:150px;display:flex;align-items:flex-end;text-decoration:none;border:1px solid var(--border)}
+    .cat-tile span{position:relative;z-index:2;padding:14px 16px;font-weight:800;font-size:18px;color:#fff}
+    .cat-tile::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,38,29,.88),rgba(20,38,29,.05) 60%)}
+    .about-teaser{margin:10px 0 6px;background:var(--panel);border:1px solid var(--border);border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+    .about-teaser h2{margin:0 0 8px;font-size:24px}
+    .about-teaser p{margin:0;color:var(--muted);max-width:560px}
+    .section-head .read-more{white-space:nowrap}
+    @media(max-width:720px){
+      .features{grid-template-columns:1fr}
+      .cat-tiles{grid-template-columns:1fr 1fr}
+      .cat-tile{min-height:120px}
+      .cat-tile span{font-size:15px;padding:11px 12px}
+      .about-teaser{grid-template-columns:1fr;padding:20px}
+    }
+
+    /* v3.15 professional contact form */
+    .contact-form-widget{max-width:640px;margin:22px auto 6px;background:var(--panel);border:1px solid var(--border);border-radius:20px;padding:26px}
+    .contact-form-widget .contact-form-name,.contact-form-widget .contact-form-email,.contact-form-widget .contact-form-email-message{width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid var(--border);border-radius:12px;color:var(--text);padding:13px 15px;font:inherit;font-size:15px;margin:0 0 14px}
+    .contact-form-widget .contact-form-email-message{min-height:150px;resize:vertical}
+    .contact-form-widget .contact-form-name:focus,.contact-form-widget .contact-form-email:focus,.contact-form-widget .contact-form-email-message:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(231,179,76,.18)}
+    .contact-form-widget .contact-form-button-submit{display:inline-block;width:100%;background:var(--gold);color:#292D2A;border:none;border-radius:999px;padding:14px 22px;font:inherit;font-size:16px;font-weight:800;cursor:pointer}
+    .contact-form-widget .contact-form-button-submit:hover{background:#D9A62E}
+    .contact-form-widget .contact-form-error-message,.contact-form-widget .contact-form-success-message{max-width:640px;margin:12px auto 0;text-align:center;font-size:14.5px}
+    .contact-form-widget .contact-form-success-message{color:#1E7B34}
+    .contact-form-widget .contact-form-error-message{color:#B3261E}
+    @media(max-width:720px){.contact-form-widget{padding:20px 16px}}
+
+    /* v3.16 static-page typography + about box */
+    .post-body h2{border-left:4px solid var(--gold);padding-left:12px;margin:28px 0 10px;font-size:22px;line-height:1.3}
+    .post-body ul li{margin-bottom:7px}
+    .about-box{background:var(--panel);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:14px;padding:18px 20px;margin:20px 0;line-height:1.65}
+    .about-box strong{color:var(--gold)}
+
+    /* v3.17 info cards + faq for static pages */
+    .info-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 6px}
+    .info-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px}
+    .info-card h3{margin:0 0 6px;font-size:16px;border:none;padding:0}
+    .info-card p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+    .post-body h3{margin:22px 0 6px;font-size:17.5px}
+    @media(max-width:720px){.info-cards{grid-template-columns:1fr}}
+
+    /* v3.18 professional Send-a-Message section */
+    .contact-block{max-width:680px;margin:26px auto 6px;background:var(--panel);border:1px solid var(--border);border-top:4px solid var(--gold);border-radius:20px;padding:30px 30px 24px}
+    .contact-block h2{text-align:center;border:none;padding:0;margin:10px 0 6px;font-size:26px}
+    .cb-icon{width:56px;height:56px;margin:0 auto;border-radius:50%;background:rgba(231,179,76,.14);color:var(--gold);display:flex;align-items:center;justify-content:center}
+    .cb-icon svg{width:27px;height:27px}
+    .cb-sub{text-align:center;color:var(--muted);margin:0 auto 10px;max-width:440px;line-height:1.55}
+    .cb-note{text-align:center;color:var(--muted);font-size:13px;margin:16px 0 0}
+    .contact-form-widget{max-width:none;margin:0;background:transparent;border:none;border-radius:0;padding:0}
+    .contact-form-widget label{display:block;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--green);margin:0 0 7px}
+    .contact-form-widget .form-group{margin:0 0 4px}
+    @media(max-width:720px){.contact-block{padding:24px 18px 20px}}
+
+    /* v3.19 form field width + send button text fix */
+    .contact-form-widget form{width:100%}
+    .contact-form-widget .contact-form-name,.contact-form-widget .contact-form-email,.contact-form-widget .contact-form-email-message{width:100% !important;max-width:100% !important}
+    .contact-form-widget .contact-form-button-submit{display:block;line-height:1.25 !important;-webkit-appearance:none;appearance:none;text-align:center}
+
+    /* v3.20 send button height fix (Blogger bundle forces height:24px) */
+    .contact-form-widget .contact-form-button-submit{height:auto !important;min-height:54px}
+
+    /* v3.23 mobile footer: Quick Links shifted right so it is not cut */
+    @media(max-width:720px){
+      .f-quick{margin-left:24px}
+    }
+
+    /* v3.24 professional article (post) page */
+    .blog-post h1{font-size:clamp(27px,4.5vw,40px);line-height:1.22;margin:10px 0 8px}
+    .blog-post .eyebrow{background:rgba(168,184,154,.28);color:var(--green);padding:5px 12px;border-radius:999px;font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;display:inline-block}
+    .blog-post .post-meta{color:var(--muted);font-size:14px;border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:6px}
+    .post-body img{border-radius:14px;max-width:100%}
+    .post-body li::marker{color:var(--gold)}
+    .post-tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 4px}
+    .tag-chip{background:rgba(168,184,154,.25);color:var(--green);border:1px solid rgba(36,75,60,.35);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.05em}
+    .share-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:18px 0 6px;padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .share-row span{font-weight:800;font-size:15.5px}
+    .share-btns{display:flex;gap:9px}
+    .share-btns a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(36,75,60,.45);color:var(--green);display:flex;align-items:center;justify-content:center;text-decoration:none}
+    .share-btns a:hover{background:var(--gold);color:#292D2A}
+    .share-btns svg{width:19px;height:19px}
+    .author-box{display:flex;gap:16px;align-items:flex-start;background:var(--panel);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:16px;padding:20px;margin:22px 0 6px}
+    .author-box .cb-icon{margin:0;flex:0 0 auto}
+    .author-box h3{margin:2px 0 6px;font-size:18px}
+    .author-box p{margin:0;color:var(--muted);line-height:1.6}
+    .more-recipes{text-align:center;margin:26px 0 4px}
+    .more-recipes h3{font-size:21px;margin:0 0 12px}
+  @media(max-width:720px){.f-brand .footer-tagline{margin-left:auto;margin-right:auto;text-align:center}.f-brand .footer-description{margin-left:auto;margin-right:auto;text-align:center;padding:0 6px}.f-brand .socials{margin-right:12px}}@media(max-width:720px){.site-footer{padding:38px 0 22px}.footer-grid{gap:26px 16px;margin-bottom:26px}.footer-grid h3{font-size:14px;letter-spacing:2.5px;margin:0 0 14px;position:relative;padding-bottom:9px}.footer-grid h3::after{content:'';position:absolute;left:0;bottom:0;width:26px;height:2px;background:var(--gold);border-radius:2px}.footer-grid li{margin:9px 0}.footer-grid li a{font-size:14.5px;color:#E9EFE6}.footer-grid li a::before{content:'\203A';color:var(--gold);font-weight:700;margin-right:7px}.f-brand{margin-top:2px;padding-top:22px;border-top:1px solid var(--border)}.f-brand .footer-tagline{font-size:19px}.f-brand .socials a{background:#1B3A2E}.footer-bottom{gap:6px;padding-top:18px}}body{overflow-x:hidden}@media(max-width:720px){.site-footer .wrap{width:100%}}@media(max-width:720px){.f-brand{flex-direction:column;flex-wrap:nowrap;align-items:center;text-align:center}.f-brand .socials{order:2;margin:12px 0 0}.f-brand .footer-tagline{order:3;margin:12px 0 8px}.f-brand .footer-description{order:4;text-align:center;padding:0 10px;margin:0}.footer-bottom{text-align:center;justify-content:center}}@media(max-width:720px){.f-brand .socials{transform:translateX(-16px)}.f-brand .footer-tagline{transform:translateX(-16px)}.f-brand .footer-description{transform:translateX(-16px)}.site-footer{padding-bottom:10px}}@media(min-width:721px){.site-footer{padding-bottom:12px}}.sidebar{display:none}.more-recipes{display:none}.posts-layout{grid-template-columns:minmax(0,1fr)}.hero-side{display:none}.hero-grid{grid-template-columns:1fr}a[aria-label='LinkedIn']{display:none}main.wrap{flex:0 1 auto}@media(max-width:720px){#todayRecipe{display:flex;align-items:center;justify-content:center;text-align:center;width:100%;font-size:15px;font-weight:700;line-height:1.35;padding:13px 16px;border-radius:999px;background:rgba(231,179,76,.14);border:1px solid var(--gold);color:var(--gold)}#todayRecipe::before{content:'\2605';margin-right:8px}}.site-footer{flex:1 0 auto}
+    /* v4.0 REDESIGN (2026-12-05) — components, print, accessibility, header/footer on green */
+    h1,h2,h3{font-family:'Playfair Display',Georgia,'Times New Roman',serif}
+    .site-header{color:#FFFDF8}
+    .nav a{color:#FFFDF8}
+    .nav a:hover{color:var(--gold)}
+    .menu-toggle{color:#FFFDF8;border-color:rgba(255,253,248,.45)}
+    .hero{padding:34px 0 20px}
+    .hero-main{min-height:290px}
+    .hero-main h1{color:#FFFDF8}
+    .hero-main p{color:#E9EFE6}
+    .hero-search{display:flex;gap:10px;max-width:560px;margin:0 0 18px}
+    .hero-search input{flex:1;min-width:0;background:#FFFDF8;border:1px solid var(--border);border-radius:999px;padding:13px 18px;font:inherit;font-size:15px;color:var(--ink)}
+    .hero-search button{border:0;background:var(--gold);color:var(--ink);font-weight:800;border-radius:999px;padding:13px 22px;cursor:pointer;font:inherit}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .picks-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .pick-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+    .pick-thumb{display:block;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,#A8B89A,#244B3C)}
+    .pick-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .pick-content{padding:16px 18px 18px}
+    /* v4.1.3 laptop headings + bigger category/pick text */
+    @media(min-width:981px){.section-head{justify-content:center;text-align:center}.section-head>div{margin:0 auto}.section-head .read-more{display:none}}
+    .pick-content .post-label{font-size:15px;letter-spacing:1.4px}
+    .pick-content .post-title{font-size:20px;line-height:1.35;margin:7px 0 0}
+    .pick-content .post-title a{color:var(--green)!important}
+    .pick-desc{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.55}
+    .cat-tile{min-height:190px}.cat-tile span{font-size:25px;line-height:1.2;padding:18px 20px}
+    .cat-tile small{display:block;margin-top:6px;font-size:14px;font-weight:600;line-height:1.45;color:#FFF3D6}
+
+    /* v4.1.4 header: bigger nav text, smaller social icons (Shami, 2026-12-15) */
+    @media(min-width:1101px){.nav{font-size:16px;gap:22px}}
+    @media(min-width:981px) and (max-width:1100px){.nav{font-size:15px;gap:16px}}
+    @media(min-width:721px){.header-socials{gap:8px}.header-socials a{width:32px;height:32px}.header-socials svg{width:16px;height:16px}}
+    @media(min-width:721px) and (max-width:980px){.header-socials a{width:30px;height:30px}.header-socials svg{width:15px;height:15px}}
+
+    .archive-head h1{margin:0;font-size:clamp(22px,3vw,30px);border-left:4px solid var(--gold);padding-left:12px}
+    .label-intro{color:var(--muted);margin:8px 0 0;padding-left:16px;max-width:640px}
+    .breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);margin:0 0 14px}
+    .breadcrumb a{color:var(--green);font-weight:700}
+    .bc-sep{color:var(--sage)}
+    .bc-current{color:var(--muted)}
+    .recipe-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+    .jump-btn,.print-btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:10px 18px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
+    .jump-btn{background:var(--green);color:#FFFDF8;border:1px solid var(--green);text-decoration:none}
+    .print-btn{background:transparent;color:var(--green);border:1px solid var(--green)}
+    .more-recipes{display:block;background:var(--cream);border:1px solid var(--border);border-radius:16px;padding:22px}
+    .newsletter{display:none!important}
+    .footer-description{color:#D8E2D5}
+    .footer-bottom{color:#C9D6C5}
+    a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+    @media(max-width:720px){.picks-grid{grid-template-columns:1fr}.hero-search{flex-direction:column}.hero-search button{width:100%}}
+    @media print{
+      .site-header,.site-footer,.back-top,.share-row,.post-tags,.author-box,.more-recipes,.recipe-actions,.breadcrumb,.blog-pager,.sidebar,.hero{display:none!important}
+      body{background:#fff;color:#000}
+      main.wrap{width:100%}
+      .blog-post{border:0;border-radius:0;padding:0;margin:0}
+      .post-body{color:#000;font-size:12pt}
+      .post-body a{color:#000}
+    }
+    @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+/* v4.0.1 footer heading color fix */
+.site-footer .footer-grid h3,.site-footer .footer-col h3,.site-footer h3{color:#E7B34C !important}
+
+/* v4.0.2 homepage About section hidden (Shami, 2026-12-05) */
+.about-teaser{display:none !important}
+
+/* v4.0.3 hero search hidden (Shami, 2026-12-05) */
+.hero-search{display:none !important}
+
+/* v4.0.4 recipe info-box navy -> forest green (Shami, 2026-12-05) */
+.post-body div[style*="#0d1c35"],.post-body div[style*="#0D1C35"],.post-body div[style*="rgb(13, 28, 53)"]{background:#244B3C !important;border-color:#E7B34C !important}
+
+/* v4.0.5 info-box text contrast on green */
+.post-body div[style*="#0d1c35"],.post-body div[style*="#0D1C35"],.post-body div[style*="rgb(13, 28, 53)"]{color:#FFFDF8 !important}
+.post-body div[style*="#0d1c35"] *,.post-body div[style*="#0D1C35"] *,.post-body div[style*="rgb(13, 28, 53)"] *{color:#FFFDF8 !important}
+
+/* v4.1.0 related recipes grid */
+.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:4px 0 18px;text-align:left}
+.related-grid:empty{margin:0}
+.rel-card{display:flex;flex-direction:column;background:#FFFDF8;border:1px solid var(--border);border-radius:14px;overflow:hidden;text-decoration:none}
+.rel-thumb{display:block;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,#A8B89A,#244B3C)}
+.rel-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.rel-body{display:block;padding:10px 12px 12px}
+.rel-label{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#9A6B0F;margin:0 0 4px}
+.rel-title{display:block;font-size:14px;font-weight:700;line-height:1.35;color:var(--green)}
+@media(max-width:720px){.related-grid{grid-template-columns:1fr}}
+
+/* v4.1.5 motion + smooth hover on all homepage cards/images (Shami, 2026-12-15) */
+.pick-card,.post-grid .post-card,.cat-tile,.feature,.info-card,.rel-card{transition:transform .45s cubic-bezier(.22,.61,.36,1),box-shadow .45s cubic-bezier(.22,.61,.36,1),border-color .45s ease;will-change:transform}
+.pick-thumb img,.post-grid .post-thumb img,.rel-thumb img,.popular-posts .item-thumbnail img{transition:transform .7s cubic-bezier(.22,.61,.36,1),filter .7s ease;will-change:transform}
+.cat-tile span{transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+.cat-tile::after{transition:opacity .45s ease}
+.pick-card,.post-grid .post-card{position:relative}
+.pick-card::after,.post-grid .post-card::after{content:'';position:absolute;top:0;bottom:0;left:-80%;width:55%;background:linear-gradient(105deg,transparent,rgba(255,253,248,.28),transparent);transform:skewX(-18deg);transition:left .75s ease;pointer-events:none;z-index:3}
+@media(hover:hover) and (pointer:fine){
+  .pick-card:hover,.post-grid .post-card:hover,.cat-tile:hover,.feature:hover,.info-card:hover,.rel-card:hover{transform:translateY(-6px);border-color:rgba(231,179,76,.75);box-shadow:0 18px 36px rgba(36,75,60,.22)}
+  .pick-card:hover .pick-thumb img,.post-grid .post-card:hover .post-thumb img,.rel-card:hover .rel-thumb img{transform:scale(1.08);filter:brightness(1.06) saturate(1.08)}
+  .pick-card:hover::after,.post-grid .post-card:hover::after{left:125%}
+  .cat-tile:hover{transform:translateY(-6px) scale(1.015)}
+  .cat-tile:hover::after{opacity:.72}
+  .cat-tile:hover span{transform:translateY(-3px)}
+  .feature:hover svg{transform:scale(1.12) rotate(-4deg)}
+}
+.feature svg{transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+.pick-card:focus-within,.post-grid .post-card:focus-within,.cat-tile:focus-visible,.rel-card:focus-visible{transform:translateY(-4px);box-shadow:0 16px 32px rgba(36,75,60,.20);outline:2px solid var(--gold);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){
+  .pick-card,.post-grid .post-card,.cat-tile,.feature,.info-card,.rel-card,.pick-thumb img,.post-grid .post-thumb img,.rel-thumb img,.cat-tile span,.feature svg{transition:none!important}
+  .pick-card:hover,.post-grid .post-card:hover,.cat-tile:hover,.feature:hover,.info-card:hover,.rel-card:hover,.pick-card:hover .pick-thumb img,.post-grid .post-card:hover .post-thumb img,.rel-card:hover .rel-thumb img{transform:none!important}
+}
+
+/* v4.1.6 center Editor's Picks category labels (Shami, 2026-12-15) */
+.pick-content .post-label{display:block;text-align:center;text-indent:1.4px}
+
+/* v4.1.7 Latest Recipes card headings: center, white, bigger (Shami, 2026-12-15) */
+.post-grid .post-card .post-content{text-align:center}
+.post-grid .post-card .post-label{color:#FFFFFF;font-size:12px;letter-spacing:1.2px;text-align:center;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.post-grid .post-card .post-title{font-size:17px;line-height:1.35;text-align:center}
+.post-grid .post-card .post-title a,.post-grid .post-card .post-title a:hover{color:#FFFFFF}
+
+/* v4.1.9 sharp images: no stretched 400px sources (Shami, 2026-12-15) */
+.post-body img{height:auto}
+@media(max-width:720px){.post-grid .post-card .post-label{font-size:10.5px}.post-grid .post-card .post-title{font-size:13.5px}}
+
+/* v4.1.8 Browse by Category: bigger headings, smaller descriptions (Shami, 2026-12-15) */
+.cat-tile span{font-size:30px;line-height:1.15}
+.cat-tile small{font-size:12px;line-height:1.4;margin-top:5px}
+@media(max-width:720px){.cat-tile span{font-size:19px;padding:13px 14px}.cat-tile small{font-size:11px}}
+
+/* v4.1.9 Latest Recipes: one-word category headings bigger, title below smaller (Shami, 2026-12-15) */
+.post-grid .post-card .post-label{font-size:16px;letter-spacing:1.6px}
+.post-grid .post-card .post-title{font-size:14.5px;line-height:1.35}
+@media(max-width:720px){.post-grid .post-card .post-label{font-size:12.5px;letter-spacing:1.2px}.post-grid .post-card .post-title{font-size:12px}}
+
+]]></b:skin>
+</head>
+<body>
+  <div class='topline'></div>
+  <header class='site-header'>
+    <div class='wrap header-inner'>
+      <a class='brand' expr:href='data:blog.homepageUrl'><img alt='Golden Bites' class='brand-lockup' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAU7Vm16wtX4WMlcJ0Y9cu92ee8sZobDVpCYrq9couQaWjxpymcbOStvmyVW2Sa4AjpX8UoqUuHBE8h2Zv4UwJ5tVX0VndXn74L0shmFfUx5zATDni-9iwSN4U4alzdaGgAkFwywEbyBGEPse66Vk7jXuJst9gbDmOr0GtTl0O_z9SBG8ekP6noZcW1-Vn/s1600/golden-bites-lockup-v3.png'/></a>
+      <button aria-label='Toggle navigation' class='menu-toggle' onclick='toggleMenu()' type='button'>☰</button>
+      <nav class='nav' id='mainNav'>
+        <a expr:href='data:blog.homepageUrl'>Home</a>
+        <a href='/search/label/Breakfast'>Breakfast</a>
+        <a href='/search/label/Quick%20Bites'>Quick Bites</a>
+        <a href='/search/label/Healthy%20Food'>Healthy Food</a>
+        <a href='/search/label/Desserts'>Desserts</a>
+        <a href='/p/about-us.html'>About</a>
+      </nav>
+      <div class='socials header-socials'>
+          <a aria-label='Instagram' href='https://www.instagram.com/globaledgeoffical' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 7.35.63 8.14C.333 8.905.131 9.775.072 11.053.012 12.333 0 12.74 0 16s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z'/></svg></a>
+          <a aria-label='Pinterest' href='https://www.pinterest.com/goldenbitesrecipes/' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z'/></svg></a>
+          <a aria-label='TikTok' href='https://www.tiktok.com/@mindovermoney37' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z'/></svg></a>
+          <a aria-label='YouTube' href='https://www.youtube.com/@mindovermoney37' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z'/></svg></a>
+          <a aria-label='LinkedIn' href='https://www.linkedin.com/in/ahtesham-saeed-b60240405' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z'/></svg></a>
+        </div>
+    </div>
+  </header>
+
+  <main class='wrap'>
+    <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <section class='hero'>
+        <div class='hero-grid'>
+          <div class='hero-main'>
+            <span class='eyebrow'>Golden Bites Daily — Cook Better. Live Healthier.</span>
+            <h1>Discover Delicious Recipes for Every Day</h1>
+            <p>Explore simple, flavorful recipes, wholesome meals, and sweet treats made for everyday cooking.</p>
+            <form action='/search' class='hero-search' method='get' role='search'>
+              <label class='sr-only' for='heroSearchInput'>Search recipes</label>
+              <input id='heroSearchInput' name='q' placeholder='Search recipes — try &quot;pancakes&quot;' type='text'/>
+              <button type='submit'>Search</button>
+            </form>
+            <div class='hero-btns'>
+              <a class='gold-btn' href='/search'>Explore Recipes →</a>
+              <a class='ghost-btn' href='/2026/12/creamy-garlic-pasta.html' id='todayRecipe'>Today&#8217;s Recipe: Creamy Garlic Pasta</a>
+            </div>
+          </div>
+          <div class='hero-side'>
+            <a class='hero-small hs-dessert' href='/search/label/Desserts'><span class='eyebrow'>Sweet endings</span><h3>Desserts everyone loves.</h3></a>
+            <a class='hero-small hs-quick' href='/search/label/Quick%20Bites'><span class='eyebrow'>In a hurry?</span><h3>Tasty bites in 30 minutes or less.</h3></a>
+          </div>
+        </div>
+      </section>
+
+      
+</b:if>
+
+    <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <div class='section-head' style='margin-top:26px'><div><h2>Editor&#8217;s Picks</h2><p>Hand-picked favourites from the Golden Bites kitchen.</p></div></div>
+      <div class='picks-grid'>
+        <article class='pick-card'>
+          <a class='pick-thumb' href='https://goldenbitesdaily.blogspot.com/2026/12/easy-honey-garlic-salmon-recipe-20.html'><img alt='Easy Honey Garlic Salmon Recipe — 20-Minute One-Pan Dinner' decoding='async' loading='lazy' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaTEkyHuJXCmA0asFy1kzCjLW_ZPkm93vgOAPV1O-NQx4I3v9iqafrnDHtbgCL2MuOwybqYLOLs5B1fdrdjnGdjGta_NUckSK-BNuXEvdhYOH6EttnV0EaIPV-TqXi6kbysIVr4lEaOV-phqEEMyPHvL9ICCMwkvCoemfD1403ZSJzkN3mOtjx4ERf4Xm_/s800/media-generation-salmon-hero-0-9d4169da-021d-4e19-a4aa-9db279fa7eba.webp'/></a>
+          <div class='pick-content'><span class='post-label'>Main Dishes</span><h3 class='post-title'><a href='https://goldenbitesdaily.blogspot.com/2026/12/easy-honey-garlic-salmon-recipe-20.html'>Easy Honey Garlic Salmon Recipe — 20-Minute One-Pan Dinner</a></h3><p class='pick-desc'>Glossy honey-garlic salmon with tender flakes — a fast, flavour-packed dinner for busy evenings.</p></div>
+        </article>
+        <article class='pick-card'>
+          <a class='pick-thumb' href='https://goldenbitesdaily.blogspot.com/2026/12/classic-tiramisu-easy-no-bake-italian.html'><img alt='Classic Tiramisu — The Easy No-Bake Italian Dessert' decoding='async' loading='lazy' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYEdeXzXKBSlUUKpDOt5yH-PWssIul0Wk3_wMA23BgFnJuCHSQ2UrI8QAyOH8mpmV0fGMnV26Z620OAnZWg-r3VghxGzncNx-7-7pJDfOXARweb6uuM4sBu6YZkhRXE57uuRalYKQZdotQloS-fP6TGDbP8Ov86XAoHEvA8JwsovUfRlc9fEBxh3iAtqep/s800/media-generation-tiramisu-hero-0-5bd49a20-4a61-4110-8751-52bd779cabbb.webp'/></a>
+          <div class='pick-content'><span class='post-label'>Desserts</span><h3 class='post-title'><a href='https://goldenbitesdaily.blogspot.com/2026/12/classic-tiramisu-easy-no-bake-italian.html'>Classic Tiramisu — The Easy No-Bake Italian Dessert</a></h3><p class='pick-desc'>Creamy mascarpone, coffee-soaked layers and cocoa — an elegant dessert with no baking needed.</p></div>
+        </article>
+        <article class='pick-card'>
+          <a class='pick-thumb' href='https://goldenbitesdaily.blogspot.com/2026/12/fluffy-blueberry-pancakes-from-scratch.html'><img alt='Fluffy Blueberry Pancakes — From Scratch in 20 Minutes' decoding='async' loading='lazy' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCTaDh62ryRIBXoX1xYWBHOVlrplfxW4Qwol5eFFoZBLdJ9zb8fr0fQg_FamQIm60Ee79M9df0rqgMh-70v3G_rRbHEMKoIKKBGs565rzkfEB_EJQCIcI0VW-B-GBJHjg5wHCUBs-udig0TNOUJF7XT2wjOTCyJb0u4YwnsbyGuDM4L-EZkB9ABUUVHuo0/s800/media-generation-pancakes-hero-0-bc6a0372-bcd2-441e-957f-9d623d38731b.webp'/></a>
+          <div class='pick-content'><span class='post-label'>Breakfast</span><h3 class='post-title'><a href='https://goldenbitesdaily.blogspot.com/2026/12/fluffy-blueberry-pancakes-from-scratch.html'>Fluffy Blueberry Pancakes — From Scratch in 20 Minutes</a></h3><p class='pick-desc'>Soft, fluffy pancakes bursting with blueberries — a cosy breakfast ready in just 20 minutes.</p></div>
+        </article>
+      </div>
+    </b:if>
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <div class='section-head' style='margin-top:30px'><div><h2>Browse by Category</h2><p>Pick a craving, find a recipe.</p></div></div>
+      <div class='cat-tiles'>
+        <a class='cat-tile' href='/search/label/Main%20Dishes' style='background:url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjncFcOLMcTxdAzOGEy81QYB4HBI-J704w3uhZG30ClCRlfPzn58x61FQwYj9zPqYFuSeGQ09p7xUTKhr8-4DO7BOoYC4ztF24jAPkYnlV0RUTyJYq7euYNahT-lmMExuOqGY4nnBEyeSDkm3GjfKf-w7hBkFve-IbdyQmeR62UBbDuRm3LEL6Q0_CjWKeX/s800/media-generation-cat-main-course-0-d31c4cc7-bd6a-4d4d-83db-e6cf183c6fff.webp") center/cover no-repeat'><span>Main Dishes<small>Hearty dinners and family favourites.</small></span></a>
+        <a class='cat-tile' href='/search/label/Desserts' style='background:url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibdraUQoupFQeDw7W5xjWVbW8-T6crpeh2HeI0n9mo0CYb0a12wUzsZEwDD1PlMfv5LA_Y68QVLcJ-5mdHILSgG6QaAnvyzPPcZ2eoFXS1A7xdvYaIJdJCO30vsKy0J8GO__ctlZsi2rG_bs9nFm0uVjKxDPZtf70Y4Nyv5c82Gj9_UYrgVpNAQG8AP35l/s800/media-generation-hero-dessert-0-95c6c1bc-5a97-4532-935a-3aca87dd1134.webp") center/cover no-repeat'><span>Desserts<small>Sweet treats for every craving.</small></span></a>
+        <a class='cat-tile' href='/search/label/Healthy%20Food' style='background:url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDAj96mI8jAFbGSw_pHwDPKBS10ZQRMa7n08tlIDUGZpGWI4GVQst_jtIDAHRWhs0BAV6kzaMb45VB76n-9ZZy227I7eVDLNKND2JKBdzR1UsMOYEpbf6HOmB8z7BUnK7FsdS9Lms3IyN2Himl7PAQJaHSuucm0IJKaGiN1ZsJp1ki3TkoZYoncwz3QTUv/s800/media-generation-cat-healthy-0-d7fb5f64-d9d0-49cd-8cd5-af6bdda27ba6.webp") center/cover no-repeat'><span>Healthy Food<small>Fresh, nourishing everyday meals.</small></span></a>
+        <a class='cat-tile' href='/search/label/Snacks' style='background:url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1ipvu3Kd0dreiUayOSc_ReQ0wAnANpgnvfR34wiD0u0UDwxzmzKU1VH9I2G7KTUEawBAu9w6075CpOjQhFRKCIU0QP845XnXb_s77vfT1mLkByZSJe851tEsqzq6kLLqyU1rbo19VTxhr3VWUENVTQWJ58Rr2JcTKLdiHuJW7xgfRKc_jSwxjHnN7bMhR/s800/media-generation-cat-snacks-0-3eba551f-9605-4e44-992f-6c077ac187b3.webp") center/cover no-repeat'><span>Snacks<small>Quick bites to share and enjoy.</small></span></a>
+        <a class='cat-tile' href='/search/label/Breakfast' style='background:url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguxHY5a2mrZqQiYl7Fh8zOX5A0mPuFyXVcaVvITTvYHYHCts1KOnz9K5lMl5aPtDRcBEgdPLJeN7hTQEaQvYG4psk2TL0pTdPKGR7sZpqW84JelswQBIr25iFMEPSBfXH6iGPAqnxBuOFpEq7SeVPhB0D8t7Y6N4v_PFzTC7joBitAozWtOuSj_Whc8Z0l/s800/media-generation-cat-breakfast-0-6004abe3-1180-4913-9452-8f7317a68d9c.webp") center/cover no-repeat'><span>Breakfast<small>Bright starts, made delicious.</small></span></a>
+        <a class='cat-tile' href='/search/label/Quick%20Bites' style='background:url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy-PT2ZY-H0v1VN-pgzWIRaoDi5UaWHOvJAkWvgHGLR1mASukW5It5R36gwAEjECsnlXs_w3JBnulXWMToQ786K3YLkuUSQXWjdLIc6ISQnMwQD0KC2voG9EO3cqPSJXycFmIuL6Yt3hnxn8T8wSqiTjD7grDC4cNtf9DU8SUkGuMSUmvih3WLsp94oZFf/s800/media-generation-hero-quickbites-0-23bd785c-e7ef-4ddc-8648-25508ae4ea84.webp") center/cover no-repeat'><span>Quick Bites<small>Easy recipes in 30 minutes or less.</small></span></a>
+      </div>
+    </b:if>
+    <b:if cond='data:blog.pageType == &quot;static_page&quot;'><style>.posts-layout{grid-template-columns:minmax(0,1fr);padding-bottom:8px}main.wrap{width:calc(100% - 12px)}.blog-post{padding:22px 16px;margin-bottom:8px}.contact-block{max-width:none;margin-left:0;margin-right:0}main.wrap{flex:0 1 auto}.site-footer{margin-top:6px}@media(max-width:720px){main.wrap{width:100%}.blog-post{padding:18px 10px;border-radius:0;margin:0}.contact-block{padding:24px 14px 20px;border-radius:0}}</style></b:if>
+    <b:if cond='data:blog.pageType == &quot;item&quot;'><style>@media(max-width:720px){main.wrap{width:100%}.blog-post{margin:0;border-radius:0;padding:20px 12px}}</style></b:if>
+    <b:if cond='data:blog.url == data:blog.homepageUrl'><style>.posts-layout{grid-template-columns:minmax(0,1fr)}.post-grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:980px){.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:720px){.post-grid{grid-template-columns:1fr}}</style>
+    <style>.post-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:200px}.post-thumb{position:absolute;inset:0;height:auto}.post-thumb img{width:100%;height:100%;object-fit:cover;display:block}.post-content{position:relative;z-index:2;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(20,38,29,.9));flex:none}.post-label{font-size:10px}.post-title{font-size:14px;margin:3px 0 0;line-height:1.3}.post-title a{color:#fff}.read-more{display:none}main.wrap{flex:0 1 auto}@media(max-width:720px){.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.post-card{min-height:168px}.post-title{font-size:11.5px}.post-content{padding:30px 10px 10px}}@media(max-width:720px){.hero{padding-bottom:8px}.section-head{margin-top:12px!important}.posts-layout{padding-bottom:6px}}</style></b:if>
+    <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <div class='section-head' style='margin-top:26px'><div><h2>Latest Recipes</h2><p>Fresh from the Golden Bites kitchen.</p></div><a class='read-more' href='/search'>View all recipes →</a></div>
+    </b:if>
+    <div class='posts-layout'>
+      <section class='main-column'>
+        <b:section class='main' id='main' showaddelement='no'>
+          <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+              <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+              <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+              <b:widget-setting name='showAuthor'>true</b:widget-setting>
+              <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+              <b:widget-setting name='showLabels'>true</b:widget-setting>
+              <b:widget-setting name='showLocation'>false</b:widget-setting>
+              <b:widget-setting name='showReactions'>false</b:widget-setting>
+              <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+              <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+              <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main' var='this'>
+              <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                <b:loop values='data:posts' var='post'>
+                  <article class='blog-post'>
+                    <nav aria-label='Breadcrumb' class='breadcrumb'><a expr:href='data:blog.homepageUrl'>Home</a><span aria-hidden='true' class='bc-sep'>›</span><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop><span aria-hidden='true' class='bc-sep'>›</span><span aria-current='page' class='bc-current'><data:post.title/></span></nav>
+                    <span class='eyebrow'><b:loop values='data:post.labels' var='label'><data:label.name/> </b:loop></span>
+                    <h1><data:post.title/></h1>
+                    <div class='post-meta'>By <data:post.author.name/></div>
+                    <div class='recipe-actions'><a class='jump-btn' href='#recipe' onclick='jumpToRecipe(event)'>↓ Jump to Recipe</a><button class='print-btn' onclick='window.print()' type='button'>Print Recipe</button></div>
+                    <div class='post-body'><data:post.body/></div>
+                    <div class='post-tags'><b:loop values='data:post.labels' var='label'><a class='tag-chip' expr:href='data:label.url'><data:label.name/></a></b:loop></div>
+                    <div class='share-row'><span>Share this recipe:</span><div class='share-btns'>
+                      <a aria-label='Share on Pinterest' expr:href='&quot;https://pinterest.com/pin/create/button/?url=&quot; + data:post.url.canonical + &quot;&amp;description=&quot; + data:post.title' target='_blank'><svg fill='currentColor' viewBox='0 0 24 24'><path d='M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.5-1.8-4.3-4.4-4.3-3 0-4.8 2.3-4.8 4.6 0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.2-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.7-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.3 6.3-1 0-2-.5-2.3-1.2l-.6 2.4c-.2.9-.8 2-1.2 2.6.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z'/></svg></a>
+                      <a aria-label='Share on Facebook' expr:href='&quot;https://www.facebook.com/sharer/sharer.php?u=&quot; + data:post.url.canonical' target='_blank'><svg fill='currentColor' viewBox='0 0 24 24'><path d='M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4z'/></svg></a>
+                      <a aria-label='Share on WhatsApp' expr:href='&quot;https://wa.me/?text=&quot; + data:post.title + &quot;%20&quot; + data:post.url.canonical' target='_blank'><svg fill='currentColor' viewBox='0 0 24 24'><path d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2z'/></svg></a>
+                      <a aria-label='Share on X' expr:href='&quot;https://twitter.com/intent/tweet?url=&quot; + data:post.url.canonical + &quot;&amp;text=&quot; + data:post.title' target='_blank'><svg fill='currentColor' viewBox='0 0 24 24'><path d='M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.4 21H1l7.8-8.9L1.8 3h6.9l4.7 5.7L17.7 3zm-1.2 16h1.9L6.7 4.9H4.7L16.5 19z'/></svg></a>
+                    </div></div>
+                    <div class='author-box'><div class='cb-icon'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-width='1.8' viewBox='0 0 24 24'><path d='M6 13.9A4 4 0 0 1 7.4 6.1a5 5 0 0 1 9.2 0A4 4 0 0 1 18 13.9V19H6v-5.1z'/><path d='M6 17h12'/></svg></div><div><h3>By Golden Bites</h3><p>Recipes are researched and written by Golden Bites, with clear step-by-step instructions and honest timings. New recipes added every day.</p></div></div>
+                    <div class='more-recipes'><h3>You May Also Like</h3><div class='related-grid' id='gbRelated'></div><a class='gold-btn' href='/search' style='text-decoration:none'>Explore All Recipes →</a></div>
+                    <script type='text/javascript'>
+                    function gbFindLabel(){
+                      var scopes=['.breadcrumb a','.post-tags a'];
+                      for(var s=0; scopes.length > s; s++){
+                        var links=document.querySelectorAll(scopes[s]);
+                        for(var i=0; links.length > i; i++){
+                          var href=links[i].href;
+                          var marker='/search/label/';
+                          var pos=href.indexOf(marker);
+                          if(pos !== -1){
+                            var seg=href.substring(pos + marker.length);
+                            seg=seg.split('?')[0].split('#')[0].split('/')[0];
+                            if(seg){
+                              try{ return decodeURIComponent(seg); }catch(e){ return seg; }
+                            }
+                          }
+                        }
+                      }
+                      return '';
+                    }
+                    function gbNormUrl(u){
+                      var v=u.split('#')[0].split('?')[0];
+                      if(v.charAt(v.length - 1) === '/'){ v=v.substring(0, v.length - 1); }
+                      return v;
+                    }
+                    function gbRelatedFeed(data){
+                      var grid=document.getElementById('gbRelated');
+                      if(!grid){ return; }
+                      if(!data){ return; }
+                      if(!data.feed){ return; }
+                      var entries=data.feed.entry || [];
+                      var current=gbNormUrl(window.location.href);
+                      var labelText=grid.getAttribute('data-label') || '';
+                      var shown=0;
+                      for(var i=0; entries.length > i; i++){
+                        if(3 > shown){
+                          var entry=entries[i];
+                          var links=entry.link || [];
+                          var href='';
+                          for(var j=0; links.length > j; j++){
+                            if(links[j].rel === 'alternate'){ href=links[j].href; }
+                          }
+                          if(href){
+                            if(gbNormUrl(href) !== current){
+                              var title='';
+                              if(entry.title){ title=entry.title.$t || ''; }
+                              var card=document.createElement('a');
+                              card.className='rel-card';
+                              card.href=href;
+                              var thumb='';
+                              if(entry['media$thumbnail']){ thumb=entry['media$thumbnail'].url || ''; }
+                              if(thumb){
+                                thumb=thumb.replace('/s72-c/', '/s800/').replace('/s72/', '/s800/');
+                                var ts=document.createElement('span');
+                                ts.className='rel-thumb';
+                                var img=document.createElement('img');
+                                img.src=thumb;
+                                img.alt=title;
+                                img.loading='lazy';
+                                ts.appendChild(img);
+                                card.appendChild(ts);
+                              }
+                              var body=document.createElement('span');
+                              body.className='rel-body';
+                              if(labelText){
+                                var lab=document.createElement('span');
+                                lab.className='rel-label';
+                                lab.textContent=labelText;
+                                body.appendChild(lab);
+                              }
+                              var ttl=document.createElement('span');
+                              ttl.className='rel-title';
+                              ttl.textContent=title;
+                              body.appendChild(ttl);
+                              card.appendChild(body);
+                              grid.appendChild(card);
+                              shown=shown + 1;
+                            }
+                          }
+                        }
+                      }
+                    }
+                    (function(){
+                      var grid=document.getElementById('gbRelated');
+                      if(!grid){ return; }
+                      var label=gbFindLabel();
+                      if(!label){ return; }
+                      grid.setAttribute('data-label', label);
+                      var sc=document.createElement('script');
+                      sc.type='text/javascript';
+                      sc.src='/feeds/posts/default/-/' + encodeURIComponent(label) + '?alt=json-in-script&amp;callback=gbRelatedFeed&amp;max-results=6';
+                      document.getElementsByTagName('head')[0].appendChild(sc);
+                    })();
+                    </script>
+                    <script type='application/ld+json'>
+                    {"@context":"https://schema.org","@type":"BlogPosting","headline":"<data:post.title/>"<b:if cond='data:post.featuredImage'>,"image":"<data:post.featuredImage/>"</b:if>,"mainEntityOfPage":"<data:post.url.canonical/>","url":"<data:post.url.canonical/>","author":{"@type":"Organization","name":"Golden Bites","url":"<data:blog.homepageUrl/>"},"publisher":{"@type":"Organization","name":"Golden Bites","url":"<data:blog.homepageUrl/>"}}
+                    </script>
+                    <script type='application/ld+json'>
+                    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"<data:blog.homepageUrl/>"}<b:loop values='data:post.labels' var='label'>,{"@type":"ListItem","position":2,"name":"<data:label.name/>","item":"<data:label.url/>"}</b:loop>,{"@type":"ListItem","position":3,"name":"<data:post.title/>","item":"<data:post.url.canonical/>"}]}
+                    </script>
+                  </article>
+                </b:loop>
+              <b:elseif cond='data:blog.pageType == &quot;static_page&quot;'/>
+                <b:loop values='data:posts' var='post'>
+                  <article class='blog-post'>
+                    <h1><data:post.title/></h1>
+                    <div class='post-body'><data:post.body/></div>
+                  </article>
+                </b:loop>
+              <b:else/>
+                <b:if cond='data:blog.searchLabel'><div class='archive-head'><h1><data:blog.searchLabel/></h1><p class='label-intro'>Easy <data:blog.searchLabel/> recipes from Golden Bites — step by step, with honest timings, tips and substitutions in every post.</p></div></b:if>
+                <div class='post-grid'>
+                  <b:loop values='data:posts' var='post'>
+                    <article class='post-card'>
+                      <a class='post-thumb' expr:href='data:post.url'>
+                        <b:if cond='data:post.featuredImage'>
+                          <img decoding='async' expr:alt='data:post.title' expr:src='resizeImage(data:post.featuredImage, 800)' loading='lazy'/>
+                        <b:else/>
+                          <span>✦</span>
+                        </b:if>
+                      </a>
+                      <div class='post-content'>
+                        <div class='post-label'><b:loop values='data:post.labels' var='label'><data:label.name/> </b:loop></div>
+                        <h3 class='post-title'><a expr:href='data:post.url'><data:post.title/></a></h3>
+                        <a class='read-more' expr:href='data:post.url'>Read Article →</a>
+                      </div>
+                    </article>
+                  </b:loop>
+                </div>
+                <b:if cond='data:newerPageUrl or data:olderPageUrl'><div class='blog-pager'>
+                  <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>← Newer Posts</a></b:if>
+                  <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>Older Posts →</a></b:if>
+                </div></b:if>
+              </b:if>
+            </b:includable>
+          </b:widget>
+        </b:section>
+        <b:section id='contactform' showaddelement='no'>
+          <b:widget id='ContactForm1' locked='false' title='Contact Form' type='ContactForm' version='2' visible='true'>
+            <b:includable id='main' var='this'>
+              <b:if cond='data:blog.url == &quot;https://goldenbitesdaily.blogspot.com/p/contact-us.html&quot;'>
+                <div class='contact-block'>
+                  <div class='cb-icon'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-width='1.8' viewBox='0 0 24 24'><rect height='16' rx='2' width='20' x='2' y='4'/><path d='m22 7-10 6L2 7'/></svg></div>
+                  <h2>Send a Message</h2>
+                  <p class='cb-sub'>Fill in the form below and press Send — your message comes straight to the Golden Bites kitchen.</p>
+                  <b:include name='content'/>
+                  <p class='cb-note'>Your email address is only used to reply to you. We never share it with anyone.</p>
+                </div>
+              </b:if>
+            </b:includable>
+            <b:includable id='content'>
+              <div class='contact-form-widget'>
+                <form class='contact-form' expr:id='data:widget.instanceId + &quot;_contact-form&quot;' name='contact-form'>
+                  <div class='form-group'>
+                    <label expr:for='data:widget.instanceId + &quot;_contact-form-name&quot;'><data:contactFormNameMsg/></label>
+                    <input class='contact-form-name' expr:id='data:widget.instanceId + &quot;_contact-form-name&quot;' name='name' type='text'/>
+                  </div>
+                  <div class='form-group'>
+                    <label expr:for='data:widget.instanceId + &quot;_contact-form-email&quot;'><data:contactFormEmailMsg/> *</label>
+                    <input class='contact-form-email' expr:id='data:widget.instanceId + &quot;_contact-form-email&quot;' name='email' type='email'/>
+                  </div>
+                  <div class='form-group'>
+                    <label expr:for='data:widget.instanceId + &quot;_contact-form-email-message&quot;'><data:contactFormMessageMsg/> *</label>
+                    <textarea class='contact-form-email-message' cols='25' expr:id='data:widget.instanceId + &quot;_contact-form-email-message&quot;' name='email-message' rows='5'/>
+                  </div>
+                  <input class='contact-form-button contact-form-button-submit' expr:id='data:widget.instanceId + &quot;_contact-form-submit&quot;' expr:value='data:contactFormSendMsg' type='button'/>
+                  <div class='contact-form-error-message' expr:id='data:widget.instanceId + &quot;_contact-form-error-message&quot;'/>
+                  <div class='contact-form-success-message' expr:id='data:widget.instanceId + &quot;_contact-form-success-message&quot;'/>
+                </form>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </section>
+
+      <b:if cond='data:blog.pageType != &quot;static_page&quot; and data:blog.url != data:blog.homepageUrl'>
+      <aside class='sidebar'>
+        <div class='sidebar-card'>
+          <h3>Explore Categories</h3>
+          <div class='category-chips'>
+            <a class='chip' href='/search/label/Main%20Dishes'>Main Dishes</a>
+            <a class='chip' href='/search/label/Desserts'>Desserts</a>
+            <a class='chip' href='/search/label/Healthy%20Food'>Healthy Food</a>
+            <a class='chip' href='/search/label/Snacks'>Snacks</a>
+            <a class='chip' href='/search/label/Breakfast'>Breakfast</a>
+            <a class='chip' href='/search/label/Quick%20Bites'>Quick Bites</a>
+          </div>
+        </div>
+        <div class='sidebar-card'>
+          <h3>Popular Posts</h3>
+          <b:section id='popularPosts' showaddelement='yes'>
+            <b:widget id='PopularPosts1' locked='false' title='Popular Posts' type='PopularPosts' version='2' visible='true'>
+              <b:widget-settings>
+                <b:widget-setting name='numItemsToShow'>5</b:widget-setting>
+                <b:widget-setting name='showThumbnails'>true</b:widget-setting>
+                <b:widget-setting name='showSnippets'>false</b:widget-setting>
+                <b:widget-setting name='timeRange'>ALL_TIME</b:widget-setting>
+              </b:widget-settings>
+            </b:widget>
+          </b:section>
+        </div>
+      </aside>
+      </b:if>
+    </div>
+    <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      
+    </b:if>
+          <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <div class='about-teaser'>
+        <div><h2>About Golden Bites</h2><p>Golden Bites Daily shares simple, flavorful recipes, wholesome meals and sweet treats for everyday cooking — every recipe written step by step, with honest timings, tips and substitutions.</p></div>
+        <a class='gold-btn' href='/p/about-us.html'>More About Us →</a>
+      </div>
+    </b:if>
+  </main>
+
+  <footer class='site-footer'>
+    <div class='wrap'>
+      <div class='footer-grid'>
+        <div class='f-brand'>
+          <a class='footer-logo' expr:href='data:blog.homepageUrl'><img alt='Golden Bites' class='footer-lockup' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAU7Vm16wtX4WMlcJ0Y9cu92ee8sZobDVpCYrq9couQaWjxpymcbOStvmyVW2Sa4AjpX8UoqUuHBE8h2Zv4UwJ5tVX0VndXn74L0shmFfUx5zATDni-9iwSN4U4alzdaGgAkFwywEbyBGEPse66Vk7jXuJst9gbDmOr0GtTl0O_z9SBG8ekP6noZcW1-Vn/s1600/golden-bites-lockup-v3.png'/></a>
+          <div class='socials'>
+          <!-- Replace # with your real profile URLs -->
+          <a aria-label='Instagram' href='https://www.instagram.com/globaledgeoffical' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 7.35.63 8.14C.333 8.905.131 9.775.072 11.053.012 12.333 0 12.74 0 16s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z'/></svg></a>
+          <a aria-label='Pinterest' href='https://www.pinterest.com/goldenbitesrecipes/' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z'/></svg></a>
+          <a aria-label='TikTok' href='https://www.tiktok.com/@mindovermoney37' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z'/></svg></a>
+          <a aria-label='YouTube' href='https://www.youtube.com/@mindovermoney37' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z'/></svg></a>
+          <a aria-label='LinkedIn' href='https://www.linkedin.com/in/ahtesham-saeed-b60240405' rel='noopener' target='_blank'><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'><path d='M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z'/></svg></a>
+        </div>
+          <div class='footer-tagline'>Cook Better. Live Healthier.</div>
+          <p class='footer-description'>We&#8217;re here to share delicious recipes, healthy tips, and easy cooking ideas to make your life tastier and healthier.</p>
+        </div>
+        <div class='footer-col f-quick'>
+          <h3>QUICK LINKS</h3>
+          <ul>
+            <li><a expr:href='data:blog.homepageUrl'>Home</a></li>
+            <li><a href='/search'>Recipes</a></li>
+            <li><a href='/p/about-us.html'>About Us</a></li>
+            <li><a href='/p/contact-us.html'>Contact Us</a></li>
+            <li><a href='/p/privacy-policy.html'>Privacy Policy</a></li>
+            <li><a href='/p/disclaimer.html'>Disclaimer</a></li>
+          </ul>
+        </div>
+        <div class='footer-col f-cat'>
+          <h3>CATEGORIES</h3>
+          <ul>
+            <li><a href='/search/label/Main%20Dishes'>Main Dishes</a></li>
+            <li><a href='/search/label/Desserts'>Desserts</a></li>
+            <li><a href='/search/label/Healthy%20Food'>Healthy Food</a></li>
+            <li><a href='/search/label/Snacks'>Snacks</a></li>
+            <li><a href='/search/label/Breakfast'>Breakfast</a></li>
+            <li><a href='/search/label/Quick%20Bites'>Quick Bites</a></li>
+          </ul>
+        </div>
+      </div>
+
+
+      <div class='footer-bottom'>
+        <p>© <span id='currentYear'></span> Golden Bites. All rights reserved.</p>
+        
+      </div>
+    </div>
+  </footer>
+
+  <button aria-label='Back to top' class='back-top' onclick='window.scrollTo({top:0,behavior:&quot;smooth&quot;})' type='button'>↑</button>
+  <script type='text/javascript'>
+    (function(){document.querySelectorAll('.post-body img,.post-grid .post-thumb img').forEach(function(im){var src=im.getAttribute('src')||'';if(src.indexOf('blogger.googleusercontent.com')>-1){var big=src.replace(/\/(w|s)(72|160|320|400|640)(-h\d+)?(-c)?\//,'/s1200/');if(big!==src){im.removeAttribute('srcset');im.src=big;}}});})();
+    fetch('/feeds/posts/default?alt=json&amp;max-results=1').then(function(r){return r.json()}).then(function(d){var e=(d.feed.entry||[])[0];if(!e)return;var link='';e.link.forEach(function(l){if(l.rel==='alternate'){link=l.href}});var t=e.title.$t.split(' \u2014 ')[0];var b=document.getElementById('todayRecipe');if(b){if(link){b.setAttribute('href',link);b.textContent='Today\u2019s Recipe: '+t}}}).catch(function(){});
+    function toggleMenu(){var nav=document.getElementById('mainNav');if(nav){nav.classList.toggle('open');}}
+    function jumpToRecipe(event){
+      event.preventDefault();
+      var target=null;
+      var divs=document.querySelectorAll('.post-body div');
+      Array.prototype.forEach.call(divs,function(d){
+        if(!target){
+          if(d.textContent.indexOf('Prep Time:')!==-1){target=d;}
+        }
+      });
+      if(!target){target=document.querySelector('.post-body');}
+      if(target){target.scrollIntoView({behavior:'smooth',block:'start'});}
+    }
+    document.getElementById('currentYear').textContent=new Date().getFullYear();
+    function newsletterFallback(event){
+      event.preventDefault();
+      var email=document.getElementById('newsletterEmail').value;
+      var message=document.getElementById('newsletterMessage');
+      message.textContent='Newsletter signup is not connected yet. Add a newsletter provider to collect subscriptions.';
+      return false;
+    }
+  </script>
+</body>
+</html>
